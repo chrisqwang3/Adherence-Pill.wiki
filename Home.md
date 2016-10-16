@@ -1,0 +1,8 @@
+Welcome to the Adherence-Pill wiki!
+
+
+1. Run in the background:
+Get the list of user's device(maybe store in the database) 
+Try connect to these device every 1 hour. Use the combination of alarm manager and intentservice
+Pass the current scanned device list and compare with the database's list 
+Connect and retrieve the information of the devices. 
