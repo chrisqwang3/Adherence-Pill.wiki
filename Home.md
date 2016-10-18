@@ -9,3 +9,7 @@ Try connect to these device every 1 hour. Use the combination of alarm manager a
 Pass the current scanned device list and compare with the database's list 
 
 Connect and retrieve the information of the devices. 
+
+### Things About Android
+
+IntentFilter: To deal with different intent and make response 
