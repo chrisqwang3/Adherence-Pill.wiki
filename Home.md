@@ -13,3 +13,5 @@ Connect and retrieve the information of the devices.
 ### Things About Android
 
 IntentFilter: To deal with different intent and make response 
+
+http://stackoverflow.com/questions/31291498/java-lang-string-android-content-context-getpackagename-on-a-null-object-ref
