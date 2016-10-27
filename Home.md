@@ -1,1 +1,19 @@
-e
+Welcome to the Adherence-Pill wiki!
+
+
+### Run in the background:
+Get the list of user's device(maybe store in the database) 
+
+Try connect to these device every 1 hour. Use the combination of alarm manager and intentservice
+
+Pass the current scanned device list and compare with the database's list 
+
+Connect and retrieve the information of the devices. 
+
+### Things About Android
+
+IntentFilter: To deal with different intent and make response 
+
+http://stackoverflow.com/questions/31291498/java-lang-string-android-content-context-getpackagename-on-a-null-object-ref
+
+Why do we need the broadcast receiver?? Because zentri tru connect is a service, and if we need to call it from the UI (mainactivity) we need to receive the response send back from the truconnect service
