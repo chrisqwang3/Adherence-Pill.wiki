@@ -17,3 +17,6 @@ IntentFilter: To deal with different intent and make response
 http://stackoverflow.com/questions/31291498/java-lang-string-android-content-context-getpackagename-on-a-null-object-ref
 
 Why do we need the broadcast receiver?? Because zentri tru connect is a service, and if we need to call it from the UI (mainactivity) we need to receive the response send back from the truconnect service
+
+https://dhimitraq.wordpress.com/2012/11/27/using-intentservice-with-alarmmanager-to-schedule-alarms/
+
