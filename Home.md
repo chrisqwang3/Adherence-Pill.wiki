@@ -20,3 +20,4 @@ Why do we need the broadcast receiver?? Because zentri tru connect is a service,
 
 https://dhimitraq.wordpress.com/2012/11/27/using-intentservice-with-alarmmanager-to-schedule-alarms/
 
+Using Callback you can notify another Class of an asynchronous action that has completed with success or error.
