@@ -37,3 +37,5 @@ Need to seperate the broadcast receiver class and thus could perform the followi
 
 ShowToast from service:
 http://stackoverflow.com/questions/12730675/show-toast-at-current-activity-from-service
+
+So the manager could connect to one device at a time?
