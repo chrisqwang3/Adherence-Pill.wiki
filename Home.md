@@ -34,3 +34,6 @@ How to use the broadcastreceiver across different activities??
 The device seems to be connected but the service seems to keep on running!! How to use the alarm manager just to start the service and then stop the service and then start again for an hour??
 
 Need to seperate the broadcast receiver class and thus could perform the following commands once connected to the device
+
+ShowToast from service:
+http://stackoverflow.com/questions/12730675/show-toast-at-current-activity-from-service
