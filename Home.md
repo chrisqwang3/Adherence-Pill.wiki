@@ -32,3 +32,5 @@ How to use the broadcastreceiver across different activities??
 - Register the receiver not within the activity. 
 
 The device seems to be connected but the service seems to keep on running!! How to use the alarm manager just to start the service and then stop the service and then start again for an hour??
+
+Need to seperate the broadcast receiver class and thus could perform the following commands once connected to the device
