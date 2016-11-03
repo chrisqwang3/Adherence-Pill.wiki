@@ -39,3 +39,6 @@ ShowToast from service:
 http://stackoverflow.com/questions/12730675/show-toast-at-current-activity-from-service
 
 So the manager could connect to one device at a time?
+
+
+Local To check network... and upload
