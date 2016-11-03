@@ -30,3 +30,5 @@ How to get notification of whether the device is connected or not if I switch to
 How to use the broadcastreceiver across different activities??
 - We could provide an abstract class that contains a broadcast receiver and make all other activities extend the abstract class (I don't think it's doable since it's very complex)
 - Register the receiver not within the activity. 
+
+The device seems to be connected but the service seems to keep on running!! How to use the alarm manager just to start the service and then stop the service and then start again for an hour??
