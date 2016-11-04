@@ -42,3 +42,6 @@ So the manager could connect to one device at a time?
 
 
 Local To check network... and upload
+
+The backend
+https://www.quora.com/How-do-you-build-the-backend-server-for-mobile-apps
