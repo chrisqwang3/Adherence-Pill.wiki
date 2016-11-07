@@ -48,4 +48,4 @@ https://www.quora.com/How-do-you-build-the-backend-server-for-mobile-apps
 
 So everytime we connect a bottle, we need to set the time?? The bottle remembers the time itself? Do we need to update the time in our database to reveal the time information
 
-**We need to adjust the broadcast receiver class, to make it usable across classes instead of bound with the main activity **
+### We need to adjust the broadcast receiver class, to make it usable across classes instead of bound with the main activity 
