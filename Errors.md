@@ -1,0 +1,1 @@
+When do we need to set the time for device? How can we be sure that the device is connected
