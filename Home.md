@@ -1,5 +1,7 @@
 Welcome to the Adherence-Pill wiki!
 
+Document:
+https://docs.zentri.com/mobile/sdk/latest/android/com/zentri/zentri-ble-command/ZentriOSBLEManager
 
 ### Run in the background:
 Get the list of user's device(maybe store in the database) 
