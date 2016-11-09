@@ -1,1 +1,3 @@
 When do we need to set the time for device? How can we be sure that the device is connected before we trigger the time commands... 
+
+必须要确认是链接上了device才能进行下一步的工作，不是在后面写代码就可以
