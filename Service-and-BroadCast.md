@@ -12,6 +12,9 @@ Stop a service:
 
 You stop a service via the stopService() method. No matter how frequently you called the startService(intent) method, one call to the stopService() method stops the service.
 
-Run in its own:
+Run in its own  Process:
 
 Running a service in its own process will not block the application in case the service performs long running operations in its main thread. But as the services runs in its own process, you need to use some interprocess communication (IPC) to communicate to your service from other parts.Even if the service runs in its own process, you need to use asynchronous processing to perform network access, because Android does not allow network access in the main thread of a process.Running a service in its own process gives it its own memory address space and a garbage collector of the virtual machine in this process does not affect the application process. Application **rarely** need to run a service in its own process. Running services in its own process makes the communication with other Android components and the service harder to implement.
+
+Scheduling Service：
+- See http://www.vogella.com/tutorials/AndroidTaskScheduling/article.html - Android task scheduling to learn how to schedule service periodically.
