@@ -10,7 +10,7 @@ Start a service:
 
 Stop a service:
 
-You stop a service via the stopService() method. No matter how frequently you called the startService(intent) method, one call to the stopService() method stops the service.** We need to manage the lifecycle! **The system does not stop or destroy the service unless it must recover system memory and the service continues to run after onStartCommand() return
+You stop a service via the stopService() method. No matter how frequently you called the startService(intent) method, one call to the stopService() method stops the service.**We need to manage the lifecycle!** The system does not stop or destroy the service unless it must recover system memory and the service continues to run after onStartCommand() return
 
 Run in its own  Process:
 
