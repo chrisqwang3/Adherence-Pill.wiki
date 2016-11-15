@@ -6,3 +6,8 @@ Start a service:
 - startService(intent) 
 - Or bindService()
 
+ Therefore your service needs to be prepared that onStartCommand() can be called several times. In its onStartCommand() method call, the service returns an int which defines its restart behavior in case the service gets terminated by the Android platform. You can use the constants, the most common options are described by the following table.
+
+Stop a service:
+
+You stop a service via the stopService() method. No matter how frequently you called the startService(intent) method, one call to the stopService() method stops the service.
