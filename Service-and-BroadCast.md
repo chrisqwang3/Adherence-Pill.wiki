@@ -29,5 +29,7 @@ The Android system force-stops a service only when memory is low and it must rec
 
 **Different Thread**
 
+“However, because you handle each call to onStartCommand() yourself, you can perform multiple requests simultaneously. That's not what this example does, but if that's what you want, you can create a new thread for each request and run them right away instead of waiting for the previous request to finish.”
+
 Refer to the sessions in Service: https://developer.android.com/guide/components/services.html#Basics
-What does handler do?
+What does handler do? 也许并没有必要，因为manager一次只能connect一个瓶子
