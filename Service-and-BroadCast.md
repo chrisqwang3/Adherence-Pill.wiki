@@ -33,3 +33,7 @@ The Android system force-stops a service only when memory is low and it must rec
 
 Refer to the sessions in Service: https://developer.android.com/guide/components/services.html#Basics
 What does handler do? 也许并没有必要，因为manager一次只能connect一个瓶子
+
+#### Processes and Threads:
+
+https://developer.android.com/guide/components/processes-and-threads.html
