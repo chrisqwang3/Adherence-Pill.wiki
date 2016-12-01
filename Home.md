@@ -1,6 +1,10 @@
 Welcome to the Adherence-Pill wiki!
 https://www.dropbox.com/sh/ziorunv9znhunv8/AACLvn_WQe_d54TW3TPHcmH0a?dl=0
 
+View the database:
+https://secure-hamlet-72475.herokuapp.com/apps/AdherencePillProject/browser/Bottle
+
+
 Document(Mobile SDK)
 https://docs.zentri.com/mobile/sdk/latest/android/com/zentri/zentri-ble-command/ZentriOSBLEManager
 
